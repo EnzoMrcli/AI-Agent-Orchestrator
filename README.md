@@ -1,17 +1,17 @@
-# 🤖 Piloter plusieurs agents depuis un seul écran
+# 🤖 Managing Multiple Agents from One Dashboard
 
-**Projet personnel · Orchestration · FastAPI · MCP**
+**Personal Project · Orchestration · FastAPI · MCP**
 
-Quand un assistant délègue une demande, comment voir qui fait quoi et garder la main sur les actions proposées ?
+When an assistant delegates a request, how can users see who is doing what and stay in control of proposed actions?
 
-## Ma contribution
+## My Contribution
 
-J’ai posé les bases d’un assistant personnel avec un agent principal et des agents spécialisés. J’ai construit un tableau de bord et une carte pour visualiser leur organisation.
+I laid the groundwork for a personal assistant with a lead agent and specialized agents. I built a dashboard and a visual map to show how the agents are organized.
 
-## Exemple de parcours envisagé
+## Example Workflow
 
-Pour préparer une réunion, un agent rechercherait les éléments utiles et un autre proposerait une synthèse. L’utilisateur relirait le résultat avant toute action externe.
+To prepare for a meeting, one agent could find relevant material while another drafts a summary. The user would review the result before any external action.
 
 ---
 
-[Enzo Marcelli](https://github.com/EnzoMrcli) · Présentation sans code source ni données internes.
+[Enzo Marcelli](https://github.com/EnzoMrcli) · Project overview with no source code or internal data.
